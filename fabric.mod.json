@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hitboxplus",
+  "version": "${version}",
+  "name": "Proyect zzdarkking21",
+  "description": "Mod cliente para personalizar la visualización de hitboxes en Minecraft 1.21.1.",
+  "authors": [
+    "HitboxPlus Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hitboxplus.HitboxPlusClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
